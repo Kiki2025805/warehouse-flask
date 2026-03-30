@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>History</title>
+    <link rel="stylesheet" href="https://unpkg.com/spectre.css/dist/spectre.min.css">
+</head>
+<body>
+
+    <div class="container grid-lg">
+        <h1>Operation History</h1>
+
+        <p>All history records are shown below.</p>
+
+        <ul>
+            {% for item in history %}
+                <li>{{ item }}</li>
+            {% endfor %}
+        </ul>
+
+        <br>
+        <a href="/">Back to Main Page</a>
+    </div>
+
+</body>
+</html>
